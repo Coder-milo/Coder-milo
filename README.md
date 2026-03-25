@@ -52,7 +52,7 @@
 ### 🔗 Links
 
 <p align="center">
-  <a href="linkedin.com/in/jose-doria-64aa63253" target="_blank">
+  <a href="https://www.linkedin.com/in/jose-doria-64aa63253?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Perfil-blue?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
