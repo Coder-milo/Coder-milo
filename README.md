@@ -28,7 +28,7 @@
 ### ⚡ Typing Effect
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=F70000&center=true&vCenter=true&width=500&lines=Backend+Developer;React+%7C+Next.js;PHP+%7C+Laravel;TypeScript+%7C+MongoDB;Always+learning+new+things" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=F70000&center=true&vCenter=true&width=500&lines=Backend+Developer;Frontend+Developer;React+%7C+Next.js;PHP+%7C+Laravel;TypeScript+%7C+MongoDB;Always+learning+new+things" />
 </p>
 
 ---
@@ -44,7 +44,7 @@
 ### 🛠️ Tecnologías que utilizo
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,php,laravel,mysql,mongodb,cs,dotnet" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,php,laravel,mysql,mongodb" />
 </p>
 
 ---
