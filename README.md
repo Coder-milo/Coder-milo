@@ -1,16 +1,68 @@
-## Hi there 👋
+<h1 align="center">Hola 👋, soy Jose Camilo Doria</h1>
 
-<!--
-**Coder-milo/Coder-milo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  💻 Software Developer | React | Next.js | PHP | Laravel | TypeScript | SQL Server | MongoDB
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 Sobre mí
+
+🎓 Soy estudiante de Programación en la Corporación Universitaria Latinoamericana - Barranquilla, Colombia.  
+💻 Entusiasta del desarrollo de software, especialmente del backend, frontend y los proyectos desafiantes.  
+
+---
+
+### 🔥 Actividad en GitHub
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Coder-milo&theme=radical" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Coder-milo&layout=compact&theme=radical" />
+</p>
+
+---
+
+### ⚡ Typing Effect
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=F70000&center=true&vCenter=true&width=500&lines=Backend+Developer;React+%7C+Next.js;PHP+%7C+Laravel;TypeScript+%7C+MongoDB;Always+learning+new+things" />
+</p>
+
+---
+
+### ❤️ Mis pasiones
+
+🖥️ Codear  
+🎸 Música  
+🏀 Básquet  
+
+---
+
+### 🛠️ Tecnologías que utilizo
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,php,laravel,mysql,mongodb,cs,dotnet" />
+</p>
+
+---
+
+### 🔗 Links
+
+<p align="center">
+  <a href="linkedin.com/in/jose-doria-64aa63253" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Perfil-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
+
+---
+
+### 📫 Contacto
+
+<p align="center">
+  <a href="mailto:jose3012757124@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contactame-red?style=for-the-badge&logo=gmail" />
+  </a>
+</p>
