@@ -8,8 +8,8 @@
 
 ### 🧠 Sobre mí
 
-🎓 Soy estudiante de Programación en la Corporación Universitaria Latinoamericana - Barranquilla, Colombia.  
-💻 Entusiasta del desarrollo de software, especialmente del backend, frontend y los proyectos desafiantes.  
+💻 Desarrollador de software de Barranquilla, Colombia, con enfoque en desarrollo web full stack.
+🚀 Me interesa construir soluciones eficientes, trabajar en proyectos desafiantes y seguir fortaleciendo
 
 ---
 
