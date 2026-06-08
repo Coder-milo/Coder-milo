@@ -9,7 +9,8 @@
 ### 🧠 Sobre mí
 
 💻 Desarrollador de software de Barranquilla, Colombia, con enfoque en desarrollo web full stack.
-🚀 Me interesa construir soluciones eficientes, trabajar en proyectos desafiantes y seguir fortaleciendo
+
+🚀 Me interesa construir soluciones eficientes, trabajar en proyectos desafiantes y seguir fortaleciendo mis habilidades en backend, frontend y arquitectura de software.
 
 ---
 
